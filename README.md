@@ -1,4 +1,8 @@
-# SpendLens — 카드 내역 지출 분석·절약 코칭 AI 에이전트
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png"><img src="assets/readme/hero-light.png" alt="SpendLens — 카드 내역 지출 분석·절약 코칭 AI 에이전트" width="100%"></picture>
+
+</div>
 
 AI 서비스 Mini-Project **과제 2번(신규 AI Agent)**.
 카드 사용 내역에 대한 질문("9월 식비 얼마 썼어?", "구독 정리해 줘", "이상한 결제 있어?")에 **코드가 계산한 정확한 숫자**로 답한다. 절약 방법은 가이드 문서를 근거로 제안하고, 예산 변경 같은 저장 조치는 **사람 승인 후에만** 실행한다.
